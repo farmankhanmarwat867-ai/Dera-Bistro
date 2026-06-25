@@ -1,0 +1,6 @@
+{
+  "name": "Dera Bistro",
+  "description": "Premium restaurant website demo for Dera Bistro in Dera Ismail Khan, Pakistan, featuring an interactive menu, curated categories, and live order request builder.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
